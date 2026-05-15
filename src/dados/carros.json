@@ -1,0 +1,81 @@
+[
+  {
+    "id":"1",
+    "nome":"Fusca",
+    "marca":"Volkswagen",
+    "ano":"1974",
+    "imagem":"https://tse4.mm.bing.net/th/id/OIP.oFJJ7et7ZRwZeHxtc-KUgAHaE7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+
+  {
+    "id":"2",
+    "nome":"Opala",
+    "marca":"Chevrolet",
+    "ano":"1979",
+    "imagem":"https://tse3.mm.bing.net/th/id/OIP.fBJlwi6PNjJeS1Ez7GUmaQHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+
+  {
+    "id":"3",
+    "nome":"Maverick",
+    "marca":"Ford",
+    "ano":"1975",
+    "imagem":"https://tse4.mm.bing.net/th/id/OIP.iKY6FAwqqNLZp7_gRqlGegHaEC?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+
+  {
+    "id":"4",
+    "nome":"Brasília",
+    "marca":"Volkswagen",
+    "ano":"1980",
+    "imagem":"https://quatrorodas.abril.com.br/wp-content/uploads/2019/04/brasilia-verde-1-e1556227452293.jpg?quality=70&strip=info"
+  },
+
+  {
+    "id":"5",
+    "nome":"Chevette",
+    "marca":"Chevrolet",
+    "ano":"1983",
+    "imagem":"https://tse2.mm.bing.net/th/id/OIP.198WaU557cc72M5XgUn5NQHaEV?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+
+  {
+    "id":"6",
+    "nome":"Gol GTI",
+    "marca":"Volkswagen",
+    "ano":"1990",
+    "imagem":"https://cdn.motor1.com/images/mgl/LwWLW/s1/vw-gol-gti-1992.jpg"
+  },
+
+  {
+    "id":"7",
+    "nome":"Passat",
+    "marca":"Volkswagen",
+    "ano":"1978",
+    "imagem":"https://th.bing.com/th/id/R.2ac152a99c0074014ee0fbdc0b91a955?rik=Krvm9KxuWjsPsQ&pid=ImgRaw&r=0"
+  },
+
+  {
+    "id":"8",
+    "nome":"Dodge Dart",
+    "marca":"Dodge",
+    "ano":"1976",
+    "imagem":"https://tse4.mm.bing.net/th/id/OIP.jMaAn69fVCP9EVqvlf3YzAHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+
+  {
+    "id":"9",
+    "nome":"Kombi",
+    "marca":"Volkswagen",
+    "ano":"1985",
+    "imagem":"https://tse4.mm.bing.net/th/id/OIP.ho9RpcHwwKcYXMk5xvoPWAHaEi?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+
+  {
+    "id":"10",
+    "nome":"Caravan",
+    "marca":"Chevrolet",
+    "ano":"1981",
+    "imagem":"https://quatrorodas.abril.com.br/wp-content/uploads/2016/01/56995e9b0e21630a3e0eddb9qr-589-gds-brasileiros-01-e1538057492421.jpeg?resize=192"
+  }
+]
